@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_class_means_freq",
+  "source_file": "inst/SAS using chunk options, 2021_08_21.Rmd",
+  "source_blob_sha": "5aaac3994aec56c31ce871bbef15982749af2e29",
+  "source_commit": "6be8d83cd048201f1d69762755b3f470f43b022f",
+  "notes": "The PROC MEANS / PROC FREQ pair the author embeds as the SAS demo chunk in all four inst/*.Rmd walkthroughs of running SAS from R Markdown (SASmarkdown engine); byte-identical logic, using the built-in sashelp.class table exactly as in the source chunk."
+}

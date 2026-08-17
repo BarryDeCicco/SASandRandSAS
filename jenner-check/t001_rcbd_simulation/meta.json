@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_rcbd_simulation",
+  "source_file": "SAS Programs/Create RCBD_Test.sas",
+  "source_blob_sha": "e5f5eea3fea539bbd27f4ed9022055bc38847b52",
+  "source_commit": "6be8d83cd048201f1d69762755b3f470f43b022f",
+  "notes": "Simulates a randomized complete block design (10 gens x 3 reps via PROC PLAN, then two RAND('normal') response variables) and prints the first 6 rows; dropped the author's hardcoded OneDrive libname and the final permanent-dataset save, everything else (seeds, PROC PLAN factors, PROC PRINT) is unmodified from the original script."
+}
